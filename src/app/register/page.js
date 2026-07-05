@@ -55,9 +55,9 @@ export default function RegisterPage() {
     };
 
     return (
-        <div className="min-h-screen  flex items-center justify-center bg-gray-100">
+        <div className="min-h-screen  flex items-center justify-center bg-gray-400">
             <form onSubmit={handleRegister}
-                className="bg-white  text-black p-8 rounded-lg shadow-md w-96 space-y-4">
+                className="bg-gray-300  text-black p-8 rounded-lg shadow-md w-96 space-y-4">
                 <h1 className="text-2xl text-black font-bold text-center">Register</h1>
 
                 <input
